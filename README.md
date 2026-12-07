@@ -1,6 +1,13 @@
 # Core analysis algorithms and supplementary documents
 
-This [GitHub repository](https://github.com/ChenyuLIUdP/Diphthong-Dynamics-under-Lexical-Tone) accompanies *Diphthong Dynamics under Lexical Tone: Cross-Dialectal Evidence for Category-Specific f0–F1 Coupling* in Journal of the Acoustical Society of America. It contains two supplementary documents and three R scripts illustrating the core analyses.
+This [GitHub repository](https://github.com/ChenyuLIUdP/Diphthong-Dynamics-under-Lexical-Tone) accompanies the following article:
+
+Li, C., and Al-Tamimi, J. (2026).
+*Diphthong dynamics under lexical tone: Cross-dialectal evidence for category-specific f0–F1 coupling*.
+The Journal of the Acoustical Society of America, 160(6), in press.
+https://doi.org/10.1121/10.0047676
+
+The repository contains two supplementary documents and three R scripts illustrating the core statistical analyses presented in the article.
 
 ## Repository contents
 
